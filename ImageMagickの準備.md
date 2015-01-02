@@ -14,3 +14,7 @@
 ここではhomebrewを使うことを前提とします。  
 `brew install imagemagick ufraw`  
 これで下準備は完了。あとは適当にgemからRMagickをインストールしましょう。(最新版はコンパイルにコケるので一つ前のバージョンを使うといいかもしれません)
+
+# Arch Linux編
+`pacman -S imagemagick gimp-ufraw`  
+あとは普通にgemからrmagickを導入すれば大丈夫です。
